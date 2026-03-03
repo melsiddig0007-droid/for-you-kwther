@@ -951,7 +951,7 @@ body {
     font-family: 'Dancing Script', cursive;
     padding: 0px 20px;
     text-indent: 20px;
-    font-size: 16px;
+    font-size: 14px;
     opacity: 0;
 }
 .boxMail .boxMail-container .card2:hover h2{
@@ -1022,4 +1022,5 @@ body {
     cursor: pointer;
     color: white;
     z-index: 10000000000000000;
+
 }
